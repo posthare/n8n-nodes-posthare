@@ -1,0 +1,12 @@
+{
+	"node": "@posthare/n8n-nodes-posthare.posthareTrigger",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Marketing & Content", "Communication"],
+	"resources": {
+		"credentialDocumentation": [
+			{ "url": "https://github.com/posthare/n8n-nodes-posthare?tab=readme-ov-file#credentials" }
+		],
+		"primaryDocumentation": [{ "url": "https://posthare.com/developers" }]
+	}
+}
