@@ -1,0 +1,36 @@
+# Creates the package on npm. Needed once, because npm only lets you add a
+# trusted publisher to a package that already exists.
+#
+# It uploads the version to npm's staging area. Nothing can be installed until a
+# maintainer approves it on npmjs.com (Staged Packages) with two-factor sign-in.
+#
+# Needs the repository secret NPM_STAGE_TOKEN: a granular token with the
+# permission "Read and write (stage only)" and a short lifetime. Delete the token
+# and this file after the first version is approved; publish.yml takes over from there.
+
+name: First publish
+
+on:
+  workflow_dispatch:
+
+jobs:
+  stage:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write # npm provenance
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 'lts/*'
+          registry-url: 'https://registry.npmjs.org'
+      - run: npm install -g npm@11
+      - run: npm ci
+      - run: npm run lint
+      - run: npm test
+      - run: npm stage publish --provenance --access public
+        env:
+          RELEASE_MODE: 'true'
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_STAGE_TOKEN }}
