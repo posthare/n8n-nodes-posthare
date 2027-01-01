@@ -73,6 +73,7 @@ npm run dev    # starts a local n8n with the node
 
 ## Resources
 
+- [How to automate social media posting with n8n and Posthare](https://posthare.com/blog/automate-social-media-posting-with-n8n?utm_source=github&utm_medium=repository&utm_campaign=posthare_global_launch_2026&utm_content=n8n-node)
 - [Posthare API documentation](https://posthare.com/developers)
 - [n8n community nodes documentation](https://docs.n8n.io/integrations/#community-nodes)
 - [Ready workflows](https://github.com/posthare/automation-templates)
