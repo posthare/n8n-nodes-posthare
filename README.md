@@ -48,6 +48,8 @@ Restart n8n and search for "Posthare" in the node list. On n8n Cloud you can use
 
 The Posthare node can also be used as a tool by n8n AI agents.
 
+![A test workflow: list accounts, schedule, read, cancel, list cancelled posts](https://raw.githubusercontent.com/posthare/n8n-nodes-posthare/main/docs/node-test.png)
+
 ## Usage
 
 - **Times.** A date without an offset, such as `2027-06-11T09:00:00`, is read in the time zone of the workflow. With an offset, such as `2027-06-11T09:00:00+02:00`, it is used as it is.
@@ -58,7 +60,7 @@ The Posthare node can also be used as a tool by n8n AI agents.
 
 ## Compatibility
 
-Needs Node.js 20 or newer. See the [changelog](CHANGELOG.md) for changes.
+Tested with n8n 2.50.23 on Node.js 24 (credential test, list, schedule, read and cancel, and the answer to a wrong key and a wrong id). See the [changelog](CHANGELOG.md) for changes.
 
 ## Development
 
