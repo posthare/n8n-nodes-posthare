@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- The icon for the dark theme has its own dark background, so it is also visible on a light page
+
 ## 0.1.1 (2027-01-01)
 
 - First version on npm; install steps in the README updated
