@@ -8,20 +8,20 @@ Networks: Instagram, TikTok, YouTube, LinkedIn (personal profiles), X, Facebook 
 
 ## Installation
 
-> The package is not on npm yet. Until then, install it from source on your own n8n server.
+On your own n8n server:
+
+1. Open **Settings > Community nodes** and choose **Install**.
+2. Enter `@posthare/n8n-nodes-posthare`, confirm and install.
+3. Search for "Posthare" in the node list.
+
+If your n8n has no Community nodes page, install it on the machine that runs n8n and restart n8n:
 
 ```bash
-git clone https://github.com/posthare/n8n-nodes-posthare.git
-cd n8n-nodes-posthare
-npm ci
-npm run build
-npm pack
-# then, on the machine that runs n8n:
 mkdir -p ~/.n8n/nodes && cd ~/.n8n/nodes
-npm install /path/to/posthare-n8n-nodes-posthare-0.1.0.tgz
+npm install @posthare/n8n-nodes-posthare
 ```
 
-Restart n8n and search for "Posthare" in the node list. On n8n Cloud you can use the [ready templates](https://github.com/posthare/automation-templates), which need no community node.
+n8n Cloud only installs community nodes that n8n has verified, and this one is not verified yet. On n8n Cloud you can use the [ready templates](https://github.com/posthare/automation-templates), which need no community node.
 
 ## Credentials
 
